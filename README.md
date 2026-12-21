@@ -36,9 +36,9 @@ tech-support-kw.web.app
 
 tech-support-kw.firebaseapp.com
 
-# Kuwait Tech Support
+# TechAssist KW
 
-Marketing site for **Kuwait Tech Support** — your technology partner for business growth.
+Marketing site for **TechAssist KW** — your technology partner for business growth.
 
 Positioning: *Keep your systems reliable. Keep your business moving.* Dependable technical expertise for growing businesses: integrations, maintenance, troubleshooting, and bug fixes, as an extension of your team.
 

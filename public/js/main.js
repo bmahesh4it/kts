@@ -1,8 +1,8 @@
 const translations = {
   en: {
     skip: "Skip to content",
-    brand: "Kuwait Tech Support",
-    brandShort: "KTS",
+    brand: "TechAssist KW",
+    brandShort: "KW",
     menu: "Menu",
     navServices: "Services",
     navPartnership: "Partnership",
@@ -12,7 +12,7 @@ const translations = {
     heroTitle: "Your Technology Partner for Business Growth",
     heroSub: "Keep your systems reliable. Keep your business moving.",
     heroLede:
-      "Kuwait Tech Support provides dependable technical expertise for growing businesses. From system integrations and ongoing maintenance to troubleshooting and bug fixes, we work as an extension of your team—keeping your technology secure, reliable, and aligned with your business needs.",
+      "TechAssist KW provides dependable technical expertise for growing businesses. From system integrations and ongoing maintenance to troubleshooting and bug fixes, we work as an extension of your team—keeping your technology secure, reliable, and aligned with your business needs.",
     ctaSupport: "Request a consultation",
     ctaServices: "Explore our services",
     panelLabel: "Areas of expertise",
@@ -52,7 +52,7 @@ const translations = {
     aboutEyebrow: "About us",
     aboutTitle: "An extension of your team",
     aboutP1:
-      "Kuwait Tech Support provides dependable technical expertise for growing businesses. From system integrations and ongoing maintenance to troubleshooting and bug fixes, we work as an extension of your team—keeping your technology secure, reliable, and aligned with your business needs.",
+      "TechAssist KW provides dependable technical expertise for growing businesses. From system integrations and ongoing maintenance to troubleshooting and bug fixes, we work as an extension of your team—keeping your technology secure, reliable, and aligned with your business needs.",
     quote: "Keep your systems reliable. Keep your business moving.",
     contactEyebrow: "Contact",
     contactTitle: "Discuss your requirements",
@@ -76,8 +76,8 @@ const translations = {
   },
   ar: {
     skip: "تخطٍ إلى المحتوى",
-    brand: "الكويت للدعم التقني",
-    brandShort: "KTS",
+    brand: "تيك أسيست KW",
+    brandShort: "KW",
     menu: "القائمة",
     navServices: "الخدمات",
     navPartnership: "الشراكة",
@@ -183,7 +183,7 @@ function applyLanguage(lang) {
 function setContactLinks() {
   const mail = document.querySelector("[data-email-link]");
   const emailDisplay = document.querySelector("[data-email-display]");
-  const subject = encodeURIComponent("Enquiry — Kuwait Tech Support");
+  const subject = encodeURIComponent("Enquiry — TechAssist KW");
   if (mail) mail.href = `mailto:${CONTACT.email}?subject=${subject}`;
   if (emailDisplay) {
     emailDisplay.href = `mailto:${CONTACT.email}`;

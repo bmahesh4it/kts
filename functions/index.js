@@ -38,9 +38,9 @@ exports.notifyEnquiry = onDocumentCreated(
       },
     });
 
-    const subject = `New enquiry from ${data.name || "website"} — ${data.company || "Kuwait Tech Support"}`;
+    const subject = `New enquiry from ${data.name || "website"} — ${data.company || "TechAssist KW"}`;
     const text = [
-      "A new enquiry was submitted on Kuwait Tech Support.",
+      "A new enquiry was submitted on TechAssist KW.",
       "",
       `Name: ${data.name || "—"}`,
       `Company: ${data.company || "—"}`,
@@ -51,7 +51,7 @@ exports.notifyEnquiry = onDocumentCreated(
     ].join("\n");
 
     const html = `
-      <p>A new enquiry was submitted on Kuwait Tech Support.</p>
+      <p>A new enquiry was submitted on TechAssist KW.</p>
       <p>
         <strong>Name:</strong> ${escapeHtml(data.name)}<br>
         <strong>Company:</strong> ${escapeHtml(data.company)}<br>
@@ -62,7 +62,7 @@ exports.notifyEnquiry = onDocumentCreated(
     `;
 
     await transporter.sendMail({
-      from: `"Kuwait Tech Support" <${smtpUser.value()}>`,
+      from: `"TechAssist KW" <${smtpUser.value()}>`,
       to: NOTIFY_TO,
       replyTo: data.email || NOTIFY_TO,
       subject,
